@@ -1,2 +1,2 @@
-# --vijayadharshini-portfolio
+# vijayadharshini-portfolio
 personal portfolio website
